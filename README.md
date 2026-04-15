@@ -24,7 +24,7 @@ markdown
 - AWS configure
 
 ## How to use
-- git clone <>
+- git clone <https://github.com/Sourabh9125/Cloud-Sentinel-Project.git>
 - python3.14 -m venv .env            (Create a virtual environment)
 - pip install -r requirement.txt     (Install all the required libraries)
 - python main.py                     (Simply run the main.py)
